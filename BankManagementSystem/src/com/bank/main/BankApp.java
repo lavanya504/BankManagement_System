@@ -2,7 +2,7 @@ package com.bank.main;
 
 import java.util.Scanner;
 
-import com.nit.service.BankService;
+import com.bank.service.BankService;
 
 public class BankApp {
 
